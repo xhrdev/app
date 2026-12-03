@@ -213,7 +213,7 @@ export function Maintenance() {
   );
 }
 
-const REQUEST_PATH = ['your worker', 'xhr.dev container', 'target site'];
+const REQUEST_PATH = ['your worker', 'xhrdev container', 'target site'];
 
 export function CTA() {
   return (
@@ -293,7 +293,7 @@ export function SelfHosted() {
             <p className="lede">
               every other option means shipping your customers&apos; requests,
               cookies and tokens to someone else&apos;s api — the thing
-              enterprise security reviews stop. xhr.dev runs on your side of the
+              enterprise security reviews stop. xhrdev runs on your side of the
               boundary, and works with outbound internet turned off entirely.
             </p>
             <a

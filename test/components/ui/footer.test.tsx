@@ -13,7 +13,7 @@ describe('Footer Component', () => {
 
   it('renders copyright information', () => {
     render(<Footer />);
-    assert.ok(screen.getByText(/2026 xhr\.dev software inc\./i));
+    assert.ok(screen.getByText(/2026 XHR Software Inc\./));
   });
 
   it('renders the footer links', () => {
@@ -24,7 +24,7 @@ describe('Footer Component', () => {
     );
     assert.strictEqual(
       screen.getByText('status').closest('a')?.getAttribute('href'),
-      'https://status.xhr.dev/'
+      'https://status.xhrdev.com/'
     );
     assert.strictEqual(
       screen.getByText('linkedin').closest('a')?.getAttribute('href'),

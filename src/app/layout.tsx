@@ -25,8 +25,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const DESCRIPTION =
-  "self-hosted anti-bot solvers that keep working after the vendor's next update.";
-const TITLE = 'xhr.dev — self-hosted anti-bot solvers';
+  'self-hosted anti-bot solvers built to keep up when vendors update.';
+const TITLE = 'xhrdev — self-hosted anti-bot solvers';
 
 export const metadata: Metadata = {
   alternates: {
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
         width: 1200,
       },
     ],
-    siteName: 'xhr.dev',
+    siteName: 'xhrdev',
     title: TITLE,
     type: 'website',
     url: '/',
@@ -82,7 +82,7 @@ const ORG_JSON_LD = {
   '@type': 'Organization',
   description: DESCRIPTION,
   email: 'hello@xhrdev.com',
-  name: 'xhr.dev',
+  name: 'xhrdev',
   url: 'https://xhrdev.com',
 };
 

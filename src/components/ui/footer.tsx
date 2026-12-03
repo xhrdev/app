@@ -4,7 +4,7 @@ const DOCS = 'https://docs.xhrdev.com/';
 
 const LINKS: [string, string][] = [
   ['docs', DOCS],
-  ['status', 'https://status.xhr.dev/'],
+  ['status', 'https://status.xhrdev.com/'],
   ['linkedin', 'https://www.linkedin.com/company/xhrdev/'],
   ['hello@xhrdev.com', 'mailto:hello@xhrdev.com'],
 ];
@@ -32,7 +32,7 @@ export const Footer = () => (
           width={79}
         />
         <span className="mono" style={{ color: 'var(--faint)', fontSize: 11 }}>
-          © 2026 xhr.dev software inc.
+          © 2026 XHR Software Inc.
         </span>
       </div>
       <div
