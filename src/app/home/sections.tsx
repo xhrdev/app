@@ -2,55 +2,6 @@ const CAL =
   'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0StxPnhSfRoPXxXNSlenk1eQqKYB32IzXvwzv2__QKmYNpLF8kRGVJVAMaKsraFwsAm4NMqDIO';
 const DOCS = 'https://docs.xhrdev.com/';
 
-const CUSTOMERS = ['supergood.ai', 'trymemorylane.com'];
-
-export function Customers() {
-  return (
-    <section style={{ padding: '0 0 88px' }}>
-      <div className="wrap">
-        <div
-          style={{
-            alignItems: 'center',
-            borderBottom: '1px solid var(--line)',
-            borderTop: '1px solid var(--line)',
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: 32,
-            padding: '20px 0',
-          }}
-        >
-          <span
-            className="mono"
-            style={{
-              color: 'var(--faint)',
-              fontSize: 11,
-              letterSpacing: '.14em',
-              textTransform: 'uppercase',
-            }}
-          >
-            in production at
-          </span>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 36 }}>
-            {CUSTOMERS.map((n) => (
-              <span
-                key={n}
-                style={{
-                  fontSize: 18,
-                  fontWeight: 600,
-                  letterSpacing: '-0.02em',
-                  opacity: 0.75,
-                }}
-              >
-                {n}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 const WHAT_CARDS = [
   {
     d: 'we solve at the payload level. no playwright instance to spin up, no cpu and ram burned per challenge.',
@@ -62,7 +13,7 @@ const WHAT_CARDS = [
   },
   {
     d: 'no per-request or per-gb billing at any volume. one number, whatever your traffic does.',
-    t: 'flat fee, unlimited solves',
+    t: 'flat fee, no metering',
   },
 ];
 
@@ -189,11 +140,11 @@ export function What() {
 
 const MAINT_CARDS = [
   {
-    d: "we watch the live challenges continuously. when a vendor ships new logic, the tooling auto-discovers what changed — we're not waiting on your bug report.",
+    d: 'our tooling watches live challenges and surfaces what changed when a vendor ships new logic. it is built to catch a change before your bug report does.',
     t: 'our tooling finds the change',
   },
   {
-    d: 'the fix is generated and tested automatically, then a new image goes to your private registry. you pull it and carry on.',
+    d: 'the fix is generated and tested, then a new image goes to your private registry. you pull it and carry on.',
     t: 'it patches the solver',
   },
   {
@@ -207,14 +158,15 @@ export function Maintenance() {
     <section id="maintenance" style={{ padding: '0 0 104px' }}>
       <div className="wrap">
         <h2 className="h2">
-          vendor updates
+          what happens when
           <br />
-          don&apos;t take you down
+          vendors update
         </h2>
         <p className="lede">
           &quot;what happens when akamai changes something?&quot; is the
-          question everyone asks. the answer is that our tooling discovers the
-          change and patches the solver — that loop is the product.
+          question everyone asks. the honest answer is that our tooling is built
+          to discover the change and patch the solver — that loop is the
+          product.
         </p>
         <div
           className="three"

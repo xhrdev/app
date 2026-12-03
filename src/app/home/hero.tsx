@@ -43,7 +43,7 @@ export function Hero() {
             <p className="lede" style={{ fontSize: 19, maxWidth: 440 }}>
               solvers for the hardest challenges.
               <br />
-              still working after the vendor&apos;s next update.
+              built to keep up when vendors update.
             </p>
             <div
               style={{

@@ -4,7 +4,7 @@ import { useState } from 'react';
 
 const FAQS = [
   {
-    a: 'our tooling auto-discovers the change against the live challenge and patches the solver, then pushes a new image to your registry. you pull it — no work on your side, no waiting for a human to reverse-engineer it from scratch.',
+    a: "our tooling is built to auto-discover the change against the live challenge and patch the solver, then push a new image to your registry. you pull it — fixes land as they're ready, not on a committed schedule.",
     q: 'how do you update a solver when a vendor breaks it?',
   },
   {
@@ -32,7 +32,7 @@ const FAQS = [
     q: 'do you see our traffic?',
   },
   {
-    a: "a flat fee, unlimited solves — no per-request or per-gb billing. book a call and we'll give you a number for the vendors you need.",
+    a: "a flat fee — no per-request or per-gb billing, whatever your volume. book a call and we'll give you a number for the vendors you need.",
     q: 'what does it cost?',
   },
 ];
