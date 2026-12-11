@@ -92,8 +92,8 @@ codepipeline (about 2 minutes after a push to master):
 
 - no response headers or redirects can be configured, so there is no CORS
   header and no middleware.
-- extensionless files are served as downloads, so `/showhn.txt` and the
-  open graph image (`/assets/og.png`) carry extensions.
+- extensionless files are served as downloads, so the open graph image
+  (`/assets/og.png`) carries an extension.
 
 ## archived saas code
 

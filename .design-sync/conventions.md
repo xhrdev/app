@@ -45,7 +45,7 @@ Read `_ds/xhrdev-ui/styles.css` (and its `@import`s) before styling anything —
 import { Button } from '@xhrdev/app';
 
 <div style={{ display: 'flex', gap: 12 }}>
-  <Button variant="primary" size="lg">Book a call</Button>
+  <Button variant="primary" size="lg">Read the docs</Button>
   <Button variant="secondary">Back to home</Button>
 </div>
 ```

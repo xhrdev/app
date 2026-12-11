@@ -1,7 +1,5 @@
 import { withBase } from '@/lib/base-path';
 
-const CAL =
-  'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0StxPnhSfRoPXxXNSlenk1eQqKYB32IzXvwzv2__QKmYNpLF8kRGVJVAMaKsraFwsAm4NMqDIO';
 const DOCS = 'https://docs.xhrdev.com/';
 
 export const Navbar = () => (
@@ -54,16 +52,6 @@ export const Navbar = () => (
           docs
         </a>
       </div>
-
-      <a
-        className="btn btn-a"
-        href={CAL}
-        rel="noopener noreferrer"
-        style={{ fontSize: 13, padding: '9px 16px' }}
-        target="_blank"
-      >
-        book a call →
-      </a>
     </div>
   </nav>
 );

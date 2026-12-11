@@ -1,5 +1,3 @@
-const CAL =
-  'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0StxPnhSfRoPXxXNSlenk1eQqKYB32IzXvwzv2__QKmYNpLF8kRGVJVAMaKsraFwsAm4NMqDIO';
 const DOCS = 'https://docs.xhrdev.com/';
 
 const WHAT_CARDS = [
@@ -121,14 +119,12 @@ export function What() {
           </div>
           <a
             className="mono"
-            href={CAL}
-            rel="noopener noreferrer"
+            href="mailto:hello@xhrdev.com"
             style={{
               color: 'var(--accent)',
               fontSize: 12.5,
               textDecoration: 'none',
             }}
-            target="_blank"
           >
             need another one? →
           </a>
@@ -235,22 +231,8 @@ export function CTA() {
             <h2 className="h2" style={{ fontSize: 'clamp(26px, 3vw, 34px)' }}>
               see it running in your stack
             </h2>
-            <p
-              className="mono"
-              style={{ color: 'var(--mute)', fontSize: 13, marginTop: 12 }}
-            >
-              20 minutes with the engineers who build it.
-            </p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <a
-              className="btn btn-a"
-              href={CAL}
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              book a call →
-            </a>
             <a className="btn btn-b" href="mailto:hello@xhrdev.com">
               hello@xhrdev.com
             </a>

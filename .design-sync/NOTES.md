@@ -20,7 +20,7 @@ grid cell) by adding `cfg.overrides.Navbar: {"cardMode": "single", "primaryStory
 
 `@xhrdev/app` is a Next.js app, not a published component-library package — no `main`/`module`/`exports`, no `dist/` build. This sync runs in **synth-entry mode**: `cfg.entry` is deliberately set to a path that does **not** exist on disk (`./src/components/ui/index.ts`) purely so `package-build.mjs` walks up from its `dirname()` to find the repo's real `package.json` (see the "In the DS's own source repo" comment in `package-build.mjs`). Don't "fix" this by creating that file — it flips the converter out of synth mode and it can no longer find any components (confirmed: `resolveDistEntry` then finds the real file and tries to parse `.d.ts` siblings that don't exist → `[ZERO_MATCH]`).
 
-`cfg.srcDir` is `src/components/ui` — all 4 components there are synced today: `BookCallButton`, `Button`, `Footer`, `Navbar`.
+`cfg.srcDir` is `src/components/ui` — all 3 components there are synced today: `Button`, `Footer`, `Navbar`.
 
 ## Navbar was excluded, now isn't (resolved 2026-08-08)
 
@@ -56,7 +56,7 @@ Real fixes, not attempted here (out of scope without user sign-off):
 
 ## Preview scope
 
-All 4 synced components (`BookCallButton`, `Button`, `Footer`, `Navbar`) are authored (`.design-sync/previews/*.tsx`) and graded `good`. No floor cards. `Navbar`'s nav-link row is hidden at narrow preview-card widths by the real `.hide-s` responsive rule (same behavior as an actual mobile viewport) — that's correct, not a bug.
+All 3 synced components (`Button`, `Footer`, `Navbar`) are authored (`.design-sync/previews/*.tsx`) and graded `good`. No floor cards. `Navbar`'s nav-link row is hidden at narrow preview-card widths by the real `.hide-s` responsive rule (same behavior as an actual mobile viewport) — that's correct, not a bug.
 
 ## Re-sync risks (forward-looking)
 

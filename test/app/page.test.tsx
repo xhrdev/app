@@ -17,7 +17,7 @@ describe('Home Page', () => {
 
   it('renders call-to-action buttons', async () => {
     render(await Home());
-    assert.ok(screen.getAllByText(/book a call/i).length > 0);
+    assert.ok(screen.getAllByText(/read the docs/i).length > 0);
   });
 
   it('renders feature sections', async () => {

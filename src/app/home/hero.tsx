@@ -1,7 +1,5 @@
 import { Terminal } from '@/app/home/terminal';
 
-const CAL =
-  'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0StxPnhSfRoPXxXNSlenk1eQqKYB32IzXvwzv2__QKmYNpLF8kRGVJVAMaKsraFwsAm4NMqDIO';
 const DOCS = 'https://docs.xhrdev.com/';
 
 export function Hero() {
@@ -53,14 +51,6 @@ export function Hero() {
                 marginTop: 32,
               }}
             >
-              <a
-                className="btn btn-a"
-                href={CAL}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                book a call →
-              </a>
               <a
                 className="btn btn-b"
                 href={DOCS}

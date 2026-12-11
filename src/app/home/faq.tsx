@@ -32,7 +32,7 @@ const FAQS = [
     q: 'do you see our traffic?',
   },
   {
-    a: "a flat fee — no per-request or per-gb billing, whatever your volume. book a call and we'll give you a number for the vendors you need.",
+    a: "a flat fee — no per-request or per-gb billing, whatever your volume. email hello@xhrdev.com and we'll give you a number for the vendors you need.",
     q: 'what does it cost?',
   },
 ];

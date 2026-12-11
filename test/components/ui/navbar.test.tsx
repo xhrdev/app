@@ -21,15 +21,6 @@ describe('Navbar Component', () => {
     assert.ok(screen.getByText('docs'));
   });
 
-  it('renders the book-a-call call to action', () => {
-    render(<Navbar />);
-    const cta = screen.getByText(/book a call/i);
-    assert.ok(cta);
-    assert.ok(
-      cta.closest('a')?.getAttribute('href')?.includes('calendar.google.com')
-    );
-  });
-
   it('has correct link destinations', () => {
     render(<Navbar />);
     assert.strictEqual(
