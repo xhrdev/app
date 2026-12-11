@@ -1,6 +1,8 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "ignoreDependencies": [
+    "@testing-library/dom",
+    "@testing-library/react",
     "eslint-config-next",
     "@next/eslint-plugin-next",
     "@typescript-eslint/eslint-plugin",
