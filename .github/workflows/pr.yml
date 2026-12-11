@@ -27,8 +27,14 @@ jobs:
 
   dependabot-approve-and-automerge:
     uses: xhrdev/actions/.github/workflows/dependabot-approve-and-automerge.yml@master
+    with:
+      # An automerged squash is pushed as the run's GITHUB_TOKEN identity,
+      # which fires no `push` workflows — the shared workflow dispatches this
+      # file instead once the squash lands.
+      release-workflow: pages.yml
     needs:
       - build-and-test
     permissions:
       pull-requests: write
       contents: write
+      actions: write
